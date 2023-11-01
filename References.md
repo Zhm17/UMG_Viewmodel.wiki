@@ -28,3 +28,18 @@
 * [Object references in Blueprints](https://medium.com/advanced-blueprint-scripting-in-unreal-engine/object-references-in-blueprints-4c0df7f4dc1d)
 * [[Udemy] Unreal Engine: Creating Widgets for UI](https://www.udemy.com/course/unreal-engine-creating-widgets-for-ui/)
 * [[Udemy] Unreal Engine: Advanced Widgets for UI](https://www.udemy.com/course/unreal-engine-advanced-widgets-for-ui/)
+
+
+***
+
+
+## PROJECTS
+
+* [Lyra Starter Game](https://www.unrealengine.com/marketplace/en-US/learn/lyra)
+* [UI Material Lab](https://unrealengine.com/marketplace/en-US/product/ui-material-lab)
+
+
+
+
+
+***
