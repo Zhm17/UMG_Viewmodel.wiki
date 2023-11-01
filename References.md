@@ -1,0 +1,20 @@
+## Epic Games - Unreal Engine official documentation and tutorials
+
+### UMG ViewModel
+
+* [UMG Viewmodel](https://docs.unrealengine.com/5.2/en-US/umg-viewmodel/)
+
+* [Introduction to Common UI](https://www.youtube.com/live/TTB5y-03SnE?si=_1fN04MNextyeiw1)
+
+* [Optimization Guidelines](https://docs.unrealengine.com/5.2/en-US/optimization-guidelines-for-umg-in-unreal-engine/)
+
+### UI Material
+
+* [Intuitive material building with the UI Material Lab - Part 1](https://dev.epicgames.com/community/learning/tutorials/Wz8V/unreal-engine-intuitive-material-building-with-the-ui-material-lab-part-1)
+
+
+
+
+## Tutorials and courses
+
+ * [Unreal Engine 5.2: UMG Viewmodel Updated](https://youtu.be/8VxsSjXPbOY?si=4qncsdAHmrl4lMzV)
