@@ -10,9 +10,13 @@
 
 ### UI Material
 
+* [Intuitive Material Building with the UI Material Lab - Inside Unreal](https://www.youtube.com/watch?v=WaHlhkmVDoI)
+
 * [Intuitive material building with the UI Material Lab - Part 1](https://dev.epicgames.com/community/learning/tutorials/Wz8V/unreal-engine-intuitive-material-building-with-the-ui-material-lab-part-1)
 
+* [Intuitive material building with the UI Material Lab - Part 2](https://dev.epicgames.com/community/learning/tutorials/pPWY/unreal-engine-intuitive-material-building-with-the-ui-material-lab-part-2)
 
+* [Intuitive material building with the UI Material Lab - Part 3](https://dev.epicgames.com/community/learning/tutorials/bXXJ/unreal-engine-intuitive-material-building-with-the-ui-material-lab-part-3)
 
 
 ## Tutorials and courses
