@@ -16,12 +16,8 @@ You can add new values and cards from DT Items
 ![image](https://github.com/Zhm17/UMG_Viewmodel/assets/9127419/c079a98d-7032-469e-a5ac-4cb4ea860c4d)
 
 
-
-***
-
-
+### (Data Structure)
 The values you can change are:
-(Data Structure)
 
 ## NAME
 
